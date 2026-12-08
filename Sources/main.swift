@@ -17,6 +17,8 @@ if args.contains("--register") {
 
 let app = NSApplication.shared
 app.setActivationPolicy(.accessory)   // không hiện Dock, vẫn được đặt biểu tượng trên thanh menu
+let launcher = Launcher()             // delegate là tham chiếu weak, giữ ở đây
+app.delegate = launcher
 
 let connectionName = Bundle.main.infoDictionary?["InputMethodConnectionName"] as? String ?? "VietIME_1_Connection"
 let server = IMKServer(name: connectionName, bundleIdentifier: Bundle.main.bundleIdentifier)

@@ -27,6 +27,8 @@ Gỡ: `pkill -x VietIME; rm -rf ~/Library/Input\ Methods/VietIME.app` (hoặc `m
 
 ## Dùng
 
+- **Mở VietIME.app** (Finder, Spotlight): app không có cửa sổ riêng; nó tự chuyển nguồn nhập sang
+  VietIME và hiện một bảng nhỏ báo kết quả, tự đóng sau 6 giây.
 - Telex: `s f r x j` dấu thanh, `z` xoá dấu, `aa ee oo` mũ, `aw ow uw` → ă ơ ư, `dd` → đ.
   `w` đứng riêng (`w` → ư, `nhw` → như) tắt sẵn để gõ web, what… không bị thành ư; bật trong menu.
   Khi bật, gõ `ww` trả lại chữ w.

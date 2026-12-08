@@ -6,7 +6,7 @@ SOURCES := $(wildcard Sources/*.swift)
 
 build: $(APP)
 
-$(APP): $(SOURCES) Resources/Info.plist scripts/make-icon.swift
+$(APP): $(SOURCES) Resources/Info.plist scripts/make-icon.swift scripts/make-appicon.swift
 	rm -rf $(APP)
 	mkdir -p $(APP)/Contents/MacOS $(APP)/Contents/Resources
 	swiftc -O -target arm64-apple-macos12 $(SOURCES) -o build/VietIME-arm64
@@ -14,6 +14,7 @@ $(APP): $(SOURCES) Resources/Info.plist scripts/make-icon.swift
 	lipo -create build/VietIME-arm64 build/VietIME-x86_64 -output $(APP)/Contents/MacOS/VietIME
 	cp Resources/Info.plist $(APP)/Contents/Info.plist
 	swift scripts/make-icon.swift $(APP)/Contents/Resources/icon.tiff
+	swift scripts/make-appicon.swift ime $(APP)/Contents/Resources/AppIcon.icns
 	codesign --force --sign - $(APP)
 
 test:

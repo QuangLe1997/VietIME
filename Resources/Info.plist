@@ -6,6 +6,7 @@
 	<string>vi</string>
 	<key>CFBundleDisplayName</key>
 	<string>VietIME</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
 	<key>CFBundleExecutable</key>
 	<string>VietIME</string>
 	<key>CFBundleIdentifier</key>

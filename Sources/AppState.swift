@@ -155,7 +155,7 @@ final class AppState: NSObject {
         DispatchQueue.main.async { self.refreshStatus() }
     }
 
-    private func ourSourceSelected() -> Bool {
+    func ourSourceSelected() -> Bool {
         guard let src = TISCopyCurrentKeyboardInputSource()?.takeRetainedValue(),
               let ptr = TISGetInputSourceProperty(src, kTISPropertyInputSourceID)
         else { return false }
