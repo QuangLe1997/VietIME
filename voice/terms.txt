@@ -1,0 +1,13 @@
+# Mỗi dòng một thuật ngữ hay nói, để Whisper viết đúng. Giữ ngắn (vài chục từ).
+pipeline
+GitLab
+merge request
+commit
+deploy
+server
+staging
+production
+test
+bug
+API
+Claude Code
